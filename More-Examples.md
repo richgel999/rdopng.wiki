@@ -1,3 +1,32 @@
+* lara_1024: 1024x1733 32bpp
+
+**Original image: 1,603,063 bytes, 7.23 bits/pixel (encoded with lodepng)**
+
+![lara_1024](https://github.com/richgel999/rdopng/blob/main/examples/lara_1024.png)
+
+**RDO PNG: 1,201,499 bytes, 5.416 bits/pixel**
+
+```rdopng lara_1024.png -level 3 -two_pass -lambda 300```
+
+![lara_1024_rdo](https://github.com/richgel999/rdopng/blob/main/examples/lara_1024_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  50 Mean: 0.598 RMS: 1.573 PSNR: 44.194 dB
+RGBA   Max:  50 Mean: 0.448 RMS: 1.363 PSNR: 45.443 dB
+R      Max:  31 Mean: 0.618 RMS: 1.600 PSNR: 44.047 dB
+G      Max:  44 Mean: 0.460 RMS: 1.276 PSNR: 46.013 dB
+B      Max:  50 Mean: 0.715 RMS: 1.799 PSNR: 43.028 dB
+A      Max:   0 Mean: 0.000 RMS: 0.000 PSNR: 100.000 dB
+Y 709  Max:  34 Mean: 0.445 RMS: 1.205 PSNR: 46.513 dB
+```
+
+Delta image:
+
+![lara_1024_delta](https://github.com/richgel999/rdopng/blob/main/examples/lara_1024_delta.png)
+
+
 * minerology: 552x828 24bpp
 
 **Original image: 909,280 bytes, 15.92 bits/pixel (encoded with lodepng)**
