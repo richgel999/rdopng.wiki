@@ -81,3 +81,33 @@ Delta image:
 
 ![minerology_delta](https://github.com/richgel999/rdopng/blob/main/examples/doom_delta.png)
 
+
+
+* magneto: 400x516 32bpp
+
+**Original image: 164,643 bytes, 6.37 bits/pixel (encoded with lodepng)**
+
+![magneto](https://github.com/richgel999/rdopng/blob/main/examples/magneto.png)
+
+**RDO PNG: 84,790 bytes, 3.286 bits/pixel**
+
+```rdopng lara_1024.png -level 3 -two_pass -lambda 600```
+
+![magneto_rdo](https://github.com/richgel999/rdopng/blob/main/examples/magneto_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  29 Mean: 1.111 RMS: 1.927 PSNR: 42.433 dB
+RGBA   Max:  29 Mean: 1.037 RMS: 1.796 PSNR: 43.043 dB
+R      Max:  25 Mean: 1.117 RMS: 1.867 PSNR: 42.707 dB
+G      Max:  22 Mean: 0.943 RMS: 1.667 PSNR: 43.693 dB
+B      Max:  29 Mean: 1.273 RMS: 2.208 PSNR: 41.251 dB
+A      Max:  18 Mean: 0.815 RMS: 1.330 PSNR: 45.654 dB
+Y 709  Max:  18 Mean: 0.883 RMS: 1.541 PSNR: 44.372 dB
+```
+
+Delta image:
+
+![magneto_delta](https://github.com/richgel999/rdopng/blob/main/examples/magneto_delta.png)
+
