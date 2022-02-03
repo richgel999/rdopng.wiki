@@ -1,10 +1,30 @@
 * joker_768: 768x432 24bpp
 
-Original image: 370,990 bytes, 8.9 bits/pixel (encoded with lodepng)
+**Original image: 370,990 bytes, 8.9 bits/pixel (encoded with lodepng)**
 
 ![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768.png)
 
-RDO PNG: 186,413 bytes, 4.495 bits/pixel
+**RDO PNG: 252,140 bytes, 6.080 bits/pixel**
+
+```rdopng joker_768.png -level 6 -two_pass -lambda 300```
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768_3_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  41 Mean: 0.788 RMS: 1.499 PSNR: 44.613 dB
+R      Max:  40 Mean: 0.734 RMS: 1.395 PSNR: 45.239 dB
+G      Max:  22 Mean: 0.514 RMS: 1.023 PSNR: 47.929 dB
+B      Max:  41 Mean: 1.115 RMS: 1.936 PSNR: 42.391 dB
+Y 709  Max:  18 Mean: 0.524 RMS: 0.999 PSNR: 48.141 dB
+```
+
+Delta image:
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768_3_delta.png)
+
+**RDO PNG: 186,413 bytes, 4.495 bits/pixel**
 
 ```rdopng joker_768.png -level 6 -two_pass -lambda 1000```
 
@@ -24,7 +44,7 @@ Delta image:
 
 ![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768_2_delta.png)
 
-RDO PNG: 149,135 bytes, 3.569 bits/pixel
+**RDO PNG: 149,135 bytes, 3.569 bits/pixel**
 
 ```rdopng joker_768.png -level 6 -two_pass -lambda 2000```
 
