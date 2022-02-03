@@ -92,7 +92,7 @@ Delta image:
 
 **RDO PNG: 301,910 bytes, 7.28 bits/pixel**
 
-```rdopng joker_768.png -level 4 -two_pass -lambda 300```
+```rdopng xfiles_768.png -level 4 -two_pass -lambda 300```
 
 ![xfiles_768_rdo](https://github.com/richgel999/rdopng/blob/main/examples/xfiles_768_rdo.png)
 
