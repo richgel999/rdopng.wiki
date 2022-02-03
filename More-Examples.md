@@ -79,7 +79,7 @@ Y 709  Max:  28 Mean: 0.907 RMS: 1.896 PSNR: 42.575 dB
 
 Delta image:
 
-![minerology_delta](https://github.com/richgel999/rdopng/blob/main/examples/doom_delta.png)
+![doom_delta](https://github.com/richgel999/rdopng/blob/main/examples/doom_delta.png)
 
 
 
@@ -91,7 +91,7 @@ Delta image:
 
 **RDO PNG: 84,790 bytes, 3.286 bits/pixel**
 
-```rdopng lara_1024.png -level 3 -two_pass -lambda 600```
+```rdopng magneto.png -level 3 -two_pass -lambda 600```
 
 ![magneto_rdo](https://github.com/richgel999/rdopng/blob/main/examples/magneto_rdo.png)
 
@@ -110,4 +110,34 @@ Y 709  Max:  18 Mean: 0.883 RMS: 1.541 PSNR: 44.372 dB
 Delta image:
 
 ![magneto_delta](https://github.com/richgel999/rdopng/blob/main/examples/magneto_delta.png)
+
+
+
+
+**RDO PNG: 72,941 bytes, 2.827 bits/pixel**
+
+```rdopng magneto.png -level 3 -two_pass -lambda 600 -rt```
+
+![magneto_rdo](https://github.com/richgel999/rdopng/blob/main/examples/magneto_2_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  32 Mean: 1.107 RMS: 1.925 PSNR: 42.441 dB
+RGBA   Max:  32 Mean: 0.838 RMS: 1.681 PSNR: 43.619 dB
+R      Max:  25 Mean: 1.074 RMS: 1.847 PSNR: 42.799 dB
+G      Max:  22 Mean: 0.954 RMS: 1.653 PSNR: 43.763 dB
+B      Max:  32 Mean: 1.293 RMS: 2.230 PSNR: 41.166 dB
+A      Max:  18 Mean: 0.032 RMS: 0.430 PSNR: 55.460 dB
+Y 709  Max:  18 Mean: 0.903 RMS: 1.547 PSNR: 44.340 dB
+```
+
+Delta image:
+
+![magneto_delta](https://github.com/richgel999/rdopng/blob/main/examples/magneto_2_delta.png)
+
+Alpha delta image:
+
+![magneto_delta](https://github.com/richgel999/rdopng/blob/main/examples/magneto_2_alpha_delta.png)
+
 
