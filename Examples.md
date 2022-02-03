@@ -64,3 +64,23 @@ Delta image:
 
 ![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768_delta.png)
 
+**RDO PNG: 112,577 bytes, 2.715 bits/pixel**
+
+```rdopng joker_768.png -level 14 -two_pass -lambda 4000```
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768_4_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  62 Mean: 2.291 RMS: 3.650 PSNR: 36.886 dB
+R      Max:  49 Mean: 2.248 RMS: 3.538 PSNR: 37.155 dB
+G      Max:  25 Mean: 1.686 RMS: 2.674 PSNR: 39.589 dB
+B      Max:  62 Mean: 2.938 RMS: 4.505 PSNR: 35.058 dB
+Y 709  Max:  21 Mean: 1.616 RMS: 2.532 PSNR: 40.062 dB
+```
+             
+Delta image:
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/joker_768_4_delta.png)
+
