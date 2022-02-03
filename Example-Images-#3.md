@@ -23,3 +23,33 @@ Y 709  Max:  19 Mean: 1.457 RMS: 2.186 PSNR: 41.337 dB
 Delta image:
 
 ![waterfall_delta](https://github.com/richgel999/rdopng/blob/main/examples/waterfall_delta.png)
+
+
+
+
+* puppy: 1024x788 24bpp
+
+**Original image: 1,596,498 bytes, 15.83 bits/pixel (encoded with lodepng)**
+
+![puppy](https://github.com/richgel999/rdopng/blob/main/examples/puppy.png)
+
+**RDO PNG: 593,962 bytes, 5.889 bits/pixel**
+
+```rdopng puppy.png -level 4 -two_pass -lambda 1000```
+
+![puppy_rdo](https://github.com/richgel999/rdopng/blob/main/examples/puppy_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  52 Mean: 3.436 RMS: 5.032 PSNR: 34.096 dB
+R      Max:  30 Mean: 2.977 RMS: 4.143 PSNR: 35.784 dB
+G      Max:  25 Mean: 2.499 RMS: 3.548 PSNR: 37.131 dB
+B      Max:  52 Mean: 4.833 RMS: 6.798 PSNR: 31.483 dB
+Y 709  Max:  21 Mean: 2.354 RMS: 3.328 PSNR: 37.687 dB
+```
+
+Delta image:
+
+![puppy_delta](https://github.com/richgel999/rdopng/blob/main/examples/puppy_delta.png)
+
