@@ -141,3 +141,33 @@ Alpha delta image:
 ![magneto_delta](https://github.com/richgel999/rdopng/blob/main/examples/magneto_2_alpha_delta.png)
 
 
+
+
+
+* kodim18: 512x768 24bpp
+
+**Original image: 782,750 bytes, 15.93 bits/pixel (encoded with lodepng)**
+
+![kodim18](https://github.com/richgel999/rdopng/blob/main/examples/kodim18.png)
+
+**RDO PNG: 235,597 bytes, 4.793 bits/pixel**
+
+```rdopng kodim18.png -level 15 -two_pass -lambda 1200```
+
+![kodim18_rdo](https://github.com/richgel999/rdopng/blob/main/examples/kodim18_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  58 Mean: 3.437 RMS: 4.766 PSNR: 34.569 dB
+R      Max:  34 Mean: 3.382 RMS: 4.553 PSNR: 34.965 dB
+G      Max:  28 Mean: 2.666 RMS: 3.635 PSNR: 36.920 dB
+B      Max:  58 Mean: 4.263 RMS: 5.847 PSNR: 32.792 dB
+Y 709  Max:  21 Mean: 2.546 RMS: 3.464 PSNR: 37.339 dB
+```
+
+Delta image:
+
+![kodim18_delta](https://github.com/richgel999/rdopng/blob/main/examples/kodim18_delta.png)
+
+
