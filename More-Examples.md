@@ -1,3 +1,5 @@
+Also see [Example Images #3](https://github.com/richgel999/rdopng/wiki/Example-Images-%233).
+
 * lara_1024: 1024x1733 32bpp
 
 **Original image: 1,603,063 bytes, 7.23 bits/pixel (encoded with lodepng)**
