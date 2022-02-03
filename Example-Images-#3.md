@@ -83,3 +83,24 @@ Delta image:
 ![gotham_delta](https://github.com/richgel999/rdopng/blob/main/examples/gotham_delta.png)
 
 
+**RDO PNG: 171,885 bytes, 3.497 bits/pixel**
+
+```rdopng waterfall.png -level 14 -two_pass -lambda 1800```
+
+![gotham_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/gotham_2_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  65 Mean: 3.484 RMS: 5.281 PSNR: 33.676 dB
+R      Max:  29 Mean: 2.848 RMS: 4.035 PSNR: 36.015 dB
+G      Max:  29 Mean: 2.533 RMS: 3.584 PSNR: 37.044 dB
+B      Max:  65 Mean: 5.071 RMS: 7.386 PSNR: 30.763 dB
+Y 709  Max:  23 Mean: 2.380 RMS: 3.352 PSNR: 37.625 dB
+```
+
+Delta image:
+
+![gotham_2_delta](https://github.com/richgel999/rdopng/blob/main/examples/gotham_2_delta.png)
+
+
