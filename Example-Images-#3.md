@@ -53,3 +53,33 @@ Delta image:
 
 ![puppy_delta](https://github.com/richgel999/rdopng/blob/main/examples/puppy_delta.png)
 
+
+
+
+* gotham: 768x512 24bpp
+
+**Original image: 622,685 bytes, 12.67 bits/pixel (encoded with lodepng)**
+
+![gotham](https://github.com/richgel999/rdopng/blob/main/examples/gotham.png)
+
+**RDO PNG: 197,784 bytes, 4.024 bits/pixel**
+
+```rdopng waterfall.png -level 13 -two_pass -lambda 1000```
+
+![gotham_rdo](https://github.com/richgel999/rdopng/blob/main/examples/gotham_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  60 Mean: 3.077 RMS: 4.825 PSNR: 34.460 dB
+R      Max:  29 Mean: 2.416 RMS: 3.452 PSNR: 37.369 dB
+G      Max:  29 Mean: 2.149 RMS: 3.081 PSNR: 38.356 dB
+B      Max:  60 Mean: 4.666 RMS: 6.960 PSNR: 31.279 dB
+Y 709  Max:  23 Mean: 2.027 RMS: 2.886 PSNR: 38.924 dB
+```
+
+Delta image:
+
+![gotham_delta](https://github.com/richgel999/rdopng/blob/main/examples/gotham_delta.png)
+
+
