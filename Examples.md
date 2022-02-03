@@ -108,3 +108,24 @@ Delta image:
 
 ![xfiles_768_delta](https://github.com/richgel999/rdopng/blob/main/examples/xfiles_768_delta.png)
 
+
+
+**RDO PNG: 169,558 bytes, 4.088 bits/pixel**
+
+```rdopng xfiles_768.png -level 4 -two_pass -lambda 300```
+
+![xfiles_768_rdo](https://github.com/richgel999/rdopng/blob/main/examples/xfiles_768_2_rdo.png)
+
+```
+RGB    Max:  34 Mean: 2.736 RMS: 4.272 PSNR: 35.518 dB
+R      Max:  34 Mean: 2.914 RMS: 4.488 PSNR: 35.089 dB
+G      Max:  28 Mean: 2.234 RMS: 3.525 PSNR: 37.188 dB
+B      Max:  33 Mean: 3.060 RMS: 4.709 PSNR: 34.672 dB
+Y 709  Max:  23 Mean: 2.117 RMS: 3.347 PSNR: 37.638 dB
+```
+
+Delta image:
+
+![xfiles_768_delta](https://github.com/richgel999/rdopng/blob/main/examples/xfiles_768_2_delta.png)
+
+
