@@ -129,3 +129,31 @@ Delta image:
 ![xfiles_768_delta](https://github.com/richgel999/rdopng/blob/main/examples/xfiles_768_2_delta.png)
 
 
+
+
+* stp: 1024x683 24bpp
+
+**Original image: 864,399 bytes, 9.89 bits/pixel (encoded with lodepng)**
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp.png)
+
+**RDO PNG: 412,128 bytes, 4.714 bits/pixel**
+
+```rdopng stp.png -level 4 -two_pass -lambda 500```
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  34 Mean: 1.138 RMS: 1.775 PSNR: 43.149 dB
+R      Max:  29 Mean: 1.253 RMS: 1.896 PSNR: 42.573 dB
+G      Max:  21 Mean: 0.828 RMS: 1.359 PSNR: 45.466 dB
+B      Max:  34 Mean: 1.334 RMS: 2.001 PSNR: 42.105 dB
+Y 709  Max:  17 Mean: 0.821 RMS: 1.316 PSNR: 45.744 dB
+```
+
+Delta image:
+
+![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp_delta.png)
+
