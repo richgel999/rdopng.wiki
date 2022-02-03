@@ -1,3 +1,3 @@
 [Example Images](wiki/Examples)
 
-[More Example Images](wiki/More Examples)
+[More Example Images](wiki/More-Examples)
