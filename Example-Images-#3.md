@@ -1,1 +1,25 @@
-new
+* waterfall: 1280x853 24bpp
+
+**Original image: 2,117,710 bytes, 15.52 bits/pixel (encoded with lodepng)**
+
+![waterfall](https://github.com/richgel999/rdopng/blob/main/examples/waterfall.png)
+
+**RDO PNG: 1,202,930 bytes, 8.814 bits/pixel**
+
+```rdopng waterfall.png -level 4 -two_pass -lambda 600```
+
+![waterfall_rdo](https://github.com/richgel999/rdopng/blob/main/examples/waterfall_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  54 Mean: 2.021 RMS: 3.075 PSNR: 38.373 dB
+R      Max:  33 Mean: 2.130 RMS: 3.164 PSNR: 38.125 dB
+G      Max:  23 Mean: 1.536 RMS: 2.316 PSNR: 40.837 dB
+B      Max:  54 Mean: 2.396 RMS: 3.605 PSNR: 36.992 dB
+Y 709  Max:  19 Mean: 1.457 RMS: 2.186 PSNR: 41.337 dB
+```
+
+Delta image:
+
+![waterfall_delta](https://github.com/richgel999/rdopng/blob/main/examples/waterfall_delta.png)
