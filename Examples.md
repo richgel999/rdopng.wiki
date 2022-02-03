@@ -135,13 +135,13 @@ Delta image:
 
 **Original image: 864,399 bytes, 9.89 bits/pixel (encoded with lodepng)**
 
-![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp.png)
+![stp](https://github.com/richgel999/rdopng/blob/main/examples/stp.png)
 
 **RDO PNG: 412,128 bytes, 4.714 bits/pixel**
 
 ```rdopng stp.png -level 4 -two_pass -lambda 500```
 
-![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp_rdo.png)
+![stp_rdo](https://github.com/richgel999/rdopng/blob/main/examples/stp_rdo.png)
 
 Statistics:
 
@@ -155,7 +155,7 @@ Y 709  Max:  17 Mean: 0.821 RMS: 1.316 PSNR: 45.744 dB
 
 Delta image:
 
-![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp_delta.png)
+![stp_delta](https://github.com/richgel999/rdopng/blob/main/examples/stp_delta.png)
 
 
 
@@ -163,7 +163,7 @@ Delta image:
 
 ```rdopng stp.png -level 4 -two_pass -lambda 1000```
 
-![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp_2_rdo.png)
+![stp_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/stp_2_rdo.png)
 
 Statistics:
 
@@ -177,5 +177,28 @@ Y 709  Max:  19 Mean: 1.078 RMS: 1.651 PSNR: 43.776 dB
 
 Delta image:
 
-![joker_768](https://github.com/richgel999/rdopng/blob/main/examples/stp_2_delta.png)
+![stp_2_delta](https://github.com/richgel999/rdopng/blob/main/examples/stp_2_delta.png)
+
+
+
+**RDO PNG: 289,303 bytes, 3.309 bits/pixel**
+
+```rdopng stp.png -level 13 -lambda 2000```
+
+![stp_3_rdo](https://github.com/richgel999/rdopng/blob/main/examples/stp_3_rdo.png)
+
+Statistics:
+
+```
+RGB    Max:  39 Mean: 1.685 RMS: 2.595 PSNR: 39.848 dB
+R      Max:  36 Mean: 1.819 RMS: 2.729 PSNR: 39.412 dB
+G      Max:  24 Mean: 1.273 RMS: 2.001 PSNR: 42.106 dB
+B      Max:  39 Mean: 1.963 RMS: 2.958 PSNR: 38.710 dB
+Y 709  Max:  22 Mean: 1.219 RMS: 1.901 PSNR: 42.549 dB
+```
+
+Delta image:
+
+![stp_2_delta](https://github.com/richgel999/rdopng/blob/main/examples/stp_3_delta.png)
+
 
