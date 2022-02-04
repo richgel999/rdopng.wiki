@@ -49,3 +49,9 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 
 ![aliens_rdo](https://github.com/richgel999/rdopng/blob/main/examples/aliens_rdo.png)
 
+**RDO PNG: 209,019 bytes, 5.040 bits/pixel**
+
+```rdopng aliens.png -level 14 -two_pass -lambda 2000```
+
+![aliens_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/aliens_2_rdo.png)
+
