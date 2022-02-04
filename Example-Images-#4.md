@@ -56,7 +56,7 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 ![aliens_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/aliens_2_rdo.png)
 
 
-
+* crossyf: 1024x683 24bpp
 
 **Original image: 946,676 bytes, 10.83 bits/pixel (encoded with lodepng)**
 
