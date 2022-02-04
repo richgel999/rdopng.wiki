@@ -64,8 +64,17 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 
 **RDO PNG: 323,624 bytes, 3.702 bits/pixel**
 
-```rdopng aliens.png -level 14 -two_pass -lambda 2000```
+```rdopng crossyf.png -level 14 -two_pass -lambda 2000```
+
+Note: this is the first pass's output (pass0_output.png).
 
 ![crossyf_rdo](https://github.com/richgel999/rdopng/blob/main/examples/crossyf_rdo.png)
+
+
+**RDO PNG: 267,207 bytes, 3.034 bits/pixel**
+
+```rdopng crossfy.png -level 14 -two_pass -lambda 2000```
+
+![crossyf_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/crossyf_2_rdo.png)
 
 
