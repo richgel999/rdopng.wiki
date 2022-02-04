@@ -1,1 +1,13 @@
-new page
+Note: I'm going to skip the delta images and statistics on this page.
+
+* high_fidelity: 1080x1080 24bpp
+
+**Original image: 561,601 bytes, 3.85 bits/pixel (encoded with lodepng)**
+
+![high_fidelity](https://github.com/richgel999/rdopng/blob/main/examples/high_fidelity.png)
+
+**RDO PNG: 188,568 bytes, 1.29 bits/pixel**
+
+```rdopng high_fidelity.png -level 14 -two_pass -lambda 1500```
+
+![high_fidelity_2](https://github.com/richgel999/rdopng/blob/main/examples/high_fidelity_2.png)
