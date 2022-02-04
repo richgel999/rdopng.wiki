@@ -55,3 +55,17 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 
 ![aliens_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/aliens_2_rdo.png)
 
+
+
+
+**Original image: 946,676 bytes, 10.83 bits/pixel (encoded with lodepng)**
+
+![crossyf](https://github.com/richgel999/rdopng/blob/main/examples/crossyf.png)
+
+**RDO PNG: 323,624 bytes, 3.702 bits/pixel**
+
+```rdopng aliens.png -level 14 -two_pass -lambda 2000```
+
+![crossyf_rdo](https://github.com/richgel999/rdopng/blob/main/examples/crossyf_rdo.png)
+
+
