@@ -19,6 +19,7 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 ![high_fidelity_2](https://github.com/richgel999/rdopng/blob/main/examples/high_fidelity_2.png)
 
 
+* masterchief: 559x768 24bpp
 
 **Original image: 464,155 bytes, 8.65 bits/pixel (encoded with lodepng)**
 
