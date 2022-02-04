@@ -37,7 +37,7 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 
 ![masterchief_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/masterchief_2_rdo.png)
 
-
+* aliens: 768x432 24bpp
 
 **Original image: 522,584 bytes, 12.60 bits/pixel (encoded with lodepng)**
 
