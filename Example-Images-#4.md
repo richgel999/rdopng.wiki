@@ -30,3 +30,9 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 ```rdopng masterchief.png -level 4 -two_pass -lambda 600```
 
 ![masterchief_rdo](https://github.com/richgel999/rdopng/blob/main/examples/masterchief_rdo.png)
+
+**RDO PNG: 172,080 bytes, 3.207 bits/pixel**
+
+```rdopng masterchief.png -level 14 -two_pass -lambda 1400```
+
+![masterchief_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/masterchief_2_rdo.png)
