@@ -17,3 +17,15 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 ```rdopng high_fidelity.png -level 14 -two_pass -lambda 1500```
 
 ![high_fidelity_2](https://github.com/richgel999/rdopng/blob/main/examples/high_fidelity_2.png)
+
+
+
+**Original image: 464,155 bytes, 8.65 bits/pixel (encoded with lodepng)**
+
+![masterchief](https://github.com/richgel999/rdopng/blob/main/examples/masterchief.png)
+
+**RDO PNG: 214,551 bytes, 3.998 bits/pixel**
+
+```rdopng masterchief.png -level 4 -two_pass -lambda 600```
+
+![masterchief_rdo](https://github.com/richgel999/rdopng/blob/main/examples/masterchief_rdo.png)
