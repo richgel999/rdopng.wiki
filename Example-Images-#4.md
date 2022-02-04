@@ -6,6 +6,12 @@ Note: I'm going to skip the delta images and statistics on this page.
 
 ![high_fidelity](https://github.com/richgel999/rdopng/blob/main/examples/high_fidelity.png)
 
+**RDO PNG: 363,467 bytes, 2.493 bits/pixel**
+
+```rdopng high_fidelity.png -level 3 -two_pass -lambda 300```
+
+![high_fidelity_1](https://github.com/richgel999/rdopng/blob/main/examples/high_fidelity_1.png)
+
 **RDO PNG: 188,568 bytes, 1.29 bits/pixel**
 
 ```rdopng high_fidelity.png -level 14 -two_pass -lambda 1500```
