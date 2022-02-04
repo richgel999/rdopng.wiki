@@ -1,3 +1,5 @@
+Also see [Example Images #4](https://github.com/richgel999/rdopng/wiki/Example-Images-%234).
+
 * waterfall: 1280x853 24bpp
 
 **Original image: 2,117,710 bytes, 15.52 bits/pixel (encoded with lodepng)**
