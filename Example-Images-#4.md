@@ -36,3 +36,16 @@ Note: I'm going to skip the delta images and statistics on this page, but they a
 ```rdopng masterchief.png -level 14 -two_pass -lambda 1400```
 
 ![masterchief_2_rdo](https://github.com/richgel999/rdopng/blob/main/examples/masterchief_2_rdo.png)
+
+
+
+**Original image: 522,584 bytes, 12.60 bits/pixel (encoded with lodepng)**
+
+![aliens](https://github.com/richgel999/rdopng/blob/main/examples/aliens.png)
+
+**RDO PNG: 261,332 bytes, 6.301 bits/pixel**
+
+```rdopng aliens.png -level 6 -two_pass -lambda 1200```
+
+![aliens_rdo](https://github.com/richgel999/rdopng/blob/main/examples/aliens_rdo.png)
+
