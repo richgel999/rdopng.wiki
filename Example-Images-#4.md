@@ -1,4 +1,4 @@
-Note: I'm going to skip the delta images and statistics on this page.
+Note: I'm going to skip the delta images and statistics on this page, but they are present on the previous pages.
 
 * high_fidelity: 1080x1080 24bpp
 
